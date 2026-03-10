@@ -1,0 +1,23 @@
+git init 
+*solo se hace una sola vez.
+
+
+git add . o it add --all
+*para entrarlo en el stagyn
+
+
+git commit -m
+*"y entre comillas se coloca la nota descriptiva" ahi queda en repository. ahi ya se puede subir.(copia de seguridad temporal).
+
+
+git remote add origin https:
+*sirve para montarlo en git hub web. se coloca la direcion web que aparecen en el git hub web
+
+
+git push -u origin main
+*luego viene para subir al git el archivo o la modificacion. tambien sirve pra subier el archivo primera vez.
+
+
+git branch -M main
+*sirve para cambiar el nombre de la rama principal cuando de comienzo aparezca master.
+
