@@ -15,9 +15,16 @@ git remote add origin https:
 
 
 git push -u origin main
-*luego viene para subir al git el archivo o la modificacion. tambien sirve pra subier el archivo primera vez.
+*luego viene para subir al git el archivo o la modificacion. tambien sirve pra subir el archivo primera vez.
 
 
 git branch -M main
 *sirve para cambiar el nombre de la rama principal cuando de comienzo aparezca master.
+
+git log
+*para ver datos muy especificos
+
+git log --oneline
+* para ver datos resumidos
+
 
